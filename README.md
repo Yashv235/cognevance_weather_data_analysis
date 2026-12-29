@@ -64,10 +64,9 @@ All generated files are available in the outputs folder.
 
 ## 8. How to Run the Project
 
-Install the required libraries:
+Install dependencies:
 
 ```bash
-
 pip install -r requirements.txt
 
 Run the Python files one by one:
