@@ -20,28 +20,34 @@ This project analyzes weather data across different cities using Python. It expl
 - Seaborn
 - VS Code
 
+
 ## 4. Project Structure
+
 ```text
 cognevance_weather_data_analysis/
 ├── data/
 │   ├── weather_data.csv
 │   ├── weather_data_cleaned.csv
 │   └── city_weather_summary.csv
+│
 ├── outputs/
 │   ├── average_temperature_by_city.png
 │   ├── monthly_average_temperature.png
 │   ├── average_humidity_by_city.png
 │   ├── total_rainfall_by_city.png
 │   └── weather_analysis_report.txt
+│
 ├── src/
 │   ├── weather_analysis.py
 │   ├── weather_eda.py
 │   ├── weather_visualization.py
 │   └── weather_report.py
+│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
+
 
 ## 5. Project Workflow
 1. Dataset collection
