@@ -1,0 +1,67 @@
+
+========================================
+       WEATHER DATA ANALYSIS REPORT
+========================================
+
+1. PROJECT OVERVIEW
+
+This project analyzes weather data using Python.
+Pandas is used for data processing and analysis,
+while Matplotlib and Seaborn are used for
+data visualization.
+
+2. DATASET INFORMATION
+
+Total records: 127700
+Total cities: 50
+Start date: 2020-01-01
+End date: 2026-12-28
+
+3. KEY FINDINGS
+
+Warmest city by average temperature:
+Madurai (28.72 °C)
+
+Coolest city by average temperature:
+Leh (4.55 °C)
+
+City with highest average humidity:
+Kochi (83.62 %)
+
+City with highest recorded total rainfall:
+Gangtok (30357.40 mm)
+
+Hottest calendar month by average temperature:
+May
+
+Coldest calendar month by average temperature:
+January
+
+4. VISUALIZATION
+
+The project generated the following charts:
+
+- Average temperature by city
+- Monthly average temperature
+- Average humidity by city
+- Total rainfall by city
+
+5. TOOLS AND TECHNOLOGIES
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+6. CONCLUSION
+
+The analysis helped identify temperature,
+humidity, and rainfall patterns across cities
+and months. Data visualization made it easier
+to understand weather variations and compare
+weather conditions.
+
+========================================
+             END OF REPORT
+========================================
