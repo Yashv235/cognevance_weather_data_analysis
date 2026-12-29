@@ -27,7 +27,6 @@ cognevance_weather_data_analysis/
   - weather_data.csv
   - weather_data_cleaned.csv
   - city_weather_summary.csv
-- notebooks/
 - outputs/
   - average_temperature_by_city.png
   - monthly_average_temperature.png
@@ -67,9 +66,11 @@ All generated files are available in the outputs folder.
 
 Install the required libraries:
 
+```bash
+
 pip install -r requirements.txt
 
-Run the following commands from the project root:
+Run the Python files one by one:
 
 python src/weather_analysis.py
 python src/weather_eda.py
